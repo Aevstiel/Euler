@@ -1,0 +1,509 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100%;
+  display: flex;
+  font-family: "Inter", sans-serif;
+  background-color: white;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
+
+.sidebar {
+  width: 330px;
+  height: 100%;
+  padding-top: 23px;
+  padding-left: 22px;
+  border-right: 1px solid #eeeeee;
+}
+
+.sidebar h1 {
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.intro {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #6e6e6e;
+}
+
+.discrete {
+  color: #a83030;
+}
+
+.sidebar h2 {
+  margin-top: 100px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #6e6e6e;
+}
+
+.laws {
+  margin-top: 23px;
+}
+
+.law {
+  display: flex;
+  align-items: center;
+  width: 198px;
+  height: 37px;
+  margin-bottom: 20px;
+  padding-left: 14px;
+  background-color: #f5f5f5;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #6e6e6e;
+}
+
+.law img {
+  height: 18px;
+  margin-right: 13px;
+}
+
+.calculator {
+  margin-top: 20px;
+  margin-left: 16px;
+}
+
+.display {
+  background-color: #433e3a;
+}
+
+.display p {
+  text-align: center;
+  font-family: "Source Serif 4", serif;
+  color: white;
+}
+
+.keyboard {
+  position: relative;
+  background-color: #2e2823;
+}
+
+.keys {
+  position: absolute;
+}
+
+.key {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.red {
+  background-color: #a83030;
+  color: #ffcccc;
+}
+
+.pink {
+  background-color: #ffcccc;
+}
+
+.open {
+  font-weight: normal;
+}
+
+.close {
+  font-weight: normal;
+}
+
+.cone {
+  left: 0%;
+  top: 0%;
+  width: 12.04%;
+  height: 55.62%;
+}
+
+.ac {
+  left: 16.25%;
+  top: 0%;
+  width: 11.95%;
+  height: 42.25%;
+}
+
+.open {
+  left: 32.32%;
+  top: 0%;
+  width: 12.04%;
+  height: 21.2%;
+}
+
+.close {
+  left: 48.48%;
+  top: 0%;
+  width: 12.04%;
+  height: 21.2%;
+}
+
+.iff {
+  left: 64.65%;
+  top: 0%;
+  width: 18.69%;
+  height: 21.2%;
+}
+
+.implies {
+  left: 87.54%;
+  top: 0%;
+  width: 12.46%;
+  height: 21.2%;
+}
+
+.and {
+  left: 32.32%;
+  top: 30.16%;
+  width: 12.04%;
+  height: 42.39%;
+}
+
+.or {
+  left: 47.56%;
+  top: 30.16%;
+  width: 12.04%;
+  height: 42.39%;
+}
+
+.p {
+  left: 64.65%;
+  top: 30.16%;
+  width: 15.24%;
+  height: 18.21%;
+}
+
+.q {
+  left: 84.85%;
+  top: 30.16%;
+  width: 15.15%;
+  height: 18.21%;
+}
+
+.not {
+  left: 0%;
+  top: 62.45%;
+  width: 12.04%;
+  height: 10.1%;
+}
+
+.xor {
+  left: 16.25%;
+  top: 51.78%;
+  width: 11.95%;
+  height: 21.2%;
+}
+
+.r {
+  left: 64.65%;
+  top: 54.34%;
+  width: 15.24%;
+  height: 18.21%;
+}
+
+.s {
+  left: 84.85%;
+  top: 54.34%;
+  width: 15.15%;
+  height: 18.21%;
+}
+
+.equals {
+  left: 0%;
+  top: 79.8%;
+  width: 100%;
+  height: 20.2%;
+}
+
+.cone img {
+  width: 50%;
+}
+
+.iff img {
+  width: 42%;
+}
+
+.implies img {
+  width: 42%;
+}
+
+.and img {
+  width: 50%;
+}
+
+.or img {
+  width: 50%;
+}
+
+.xor img {
+  width: 50%;
+}
+
+.not img {
+  width: 48%;
+}
+
+.equals img {
+  width: 17%;
+}
+
+.logo {
+  position: absolute;
+  right: 27px;
+  bottom: 31px;
+  height: 25px;
+}
+
+.calculator {
+  width: 511px;
+  height: 570px;
+}
+
+.display {
+  height: 197px;
+  margin-bottom: 8px;
+  border-radius: 63px 63px 0 0;
+}
+
+.display p {
+  font-size: 28px;
+  line-height: 175px;
+}
+
+.keyboard {
+  height: 365px;
+  border-radius: 0 0 63px 63px;
+}
+
+.keys {
+  left: 27px;
+  top: 34px;
+  width: 461px;
+  height: 273px;
+}
+
+.key {
+  border-radius: 14px;
+  font-size: 28px;
+}
+
+.open,
+.close {
+  font-size: 35px;
+}
+
+
+/* For Mobiles */
+
+@media (min-height: 900px) and (min-width: 1250px) {
+
+  .sidebar {
+    width: 386px;
+    padding-top: 27px;
+    padding-left: 26px;
+  }
+
+  .sidebar h1 {
+    font-size: 35px;
+  }
+
+  .intro {
+    font-size: 17px;
+  }
+
+  .sidebar h2 {
+    margin-top: 117px;
+    font-size: 19px;
+  }
+
+  .law {
+    width: 233px;
+    height: 44px;
+    font-size: 17px;
+  }
+
+  .law img {
+    height: 21px;
+  }
+
+  .calculator {
+    margin-top: 27px;
+    margin-left: 23px;
+  }
+
+  .calculator {
+    width: 730px;
+    height: 815px;
+  }
+
+  .display {
+    height: 282px;
+    margin-bottom: 11px;
+    border-radius: 90px 90px 0 0;
+  }
+
+  .display p {
+    font-size: 40px;
+    line-height: 250px;
+  }
+
+  .keyboard {
+    height: 522px;
+    border-radius: 0 0 90px 90px;
+  }
+
+  .keys {
+    left: 38px;
+    top: 49px;
+    width: 659px;
+    height: 390px;
+  }
+
+  .key {
+    border-radius: 20px;
+    font-size: 40px;
+  }
+
+  .open{
+    font-size: 50px;
+  }
+
+  .close {
+    font-size: 50px;
+  }
+
+}
+
+
+@media (max-height: 640px) and (min-width: 861px) {
+
+  .sidebar h2 {
+    margin-top: 40px;
+  }
+
+  .calculator {
+    margin-top: 12px;
+  }
+
+  .calculator {
+    width: 402px;
+    height: 448px;
+  }
+
+  .display {
+    height: 155px;
+    margin-bottom: 6px;
+    border-radius: 50px 50px 0 0;
+  }
+
+  .display p {
+    font-size: 22px;
+    line-height: 138px;
+  }
+
+  .keyboard {
+    height: 287px;
+    border-radius: 0 0 50px 50px;
+  }
+
+  .keys {
+    left: 21px;
+    top: 27px;
+    width: 362px;
+    height: 215px;
+  }
+
+  .key {
+    border-radius: 11px;
+    font-size: 22px;
+  }
+
+  .open {
+    font-size: 28px;
+  }
+
+  .close {
+    font-size: 28px;
+  }
+
+}
+
+
+@media (max-width: 860px) {
+
+  body {
+    display: block;
+    height: auto;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    border-right: none;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .sidebar h2 {
+    margin-top: 30px;
+  }
+
+  .calculator {
+    margin: 20px auto;
+  }
+
+  .calculator {
+    width: 340px;
+    height: 380px;
+  }
+
+  .display {
+    height: 131px;
+    margin-bottom: 5px;
+    border-radius: 42px 42px 0 0;
+  }
+
+  .display p {
+    font-size: 19px;
+    line-height: 117px;
+  }
+
+  .keyboard {
+    height: 243px;
+    border-radius: 0 0 42px 42px;
+  }
+
+  .keys {
+    left: 18px;
+    top: 23px;
+    width: 307px;
+    height: 182px;
+  }
+
+  .key {
+    border-radius: 9px;
+    font-size: 19px;
+  }
+
+  .open {
+    font-size: 23px;
+  }
+
+  .close {
+    font-size: 23px;
+  }
+
+  .logo {
+    position: static;
+    display: block;
+    margin: 0 auto 20px auto;
+  }
+}
