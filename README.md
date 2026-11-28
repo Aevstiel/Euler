@@ -15,10 +15,6 @@
 </h6>
 
 <p align="center">
-  <img src="docs/assets/euler-banner.png" width="400" alt="Euler">
-</p>
-
-<p align="center">
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/-GNU_Public_License_v3-2e2823?style=for-the-badge&logo=gnu&logoColor=FFFFFF&label=LICENSE&labelColor=a83030">
   </a>
@@ -27,6 +23,9 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="docs/assets/euler-banner.png" width="400" alt="Euler">
+</p>
 
 <div align="center">
   
